@@ -8,7 +8,7 @@ I built an assurance-ready quarter-end sustainability reporting close pack that 
 
 ## Live dashboard
 
-[Open the interactive sustainability reporting dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)
+[Open the interactive sustainability reporting dashboard](https://mingaoesg.github.io/quarter-end-sustainability-close-pack/)
 
 ## Project objective
 
